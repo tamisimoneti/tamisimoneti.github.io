@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 700" role="img" aria-label="Placeholder plot">
+  <rect width="1200" height="700" fill="#FFFFFF"/>
+  <g stroke="#D9E1E6" stroke-width="1">
+    <line x1="120" y1="100" x2="1120" y2="100"/>
+    <line x1="120" y1="230" x2="1120" y2="230"/>
+    <line x1="120" y1="360" x2="1120" y2="360"/>
+    <line x1="120" y1="490" x2="1120" y2="490"/>
+  </g>
+  <g stroke="#55636F" stroke-width="2">
+    <line x1="120" y1="100" x2="120" y2="590"/>
+    <line x1="120" y1="590" x2="1120" y2="590"/>
+  </g>
+  <polyline fill="none" stroke="#0B6E8A" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"
+            points="120,520 280,470 440,490 600,380 760,330 920,250 1120,180"/>
+  <g fill="#0B6E8A">
+    <circle cx="120" cy="520" r="8"/><circle cx="280" cy="470" r="8"/><circle cx="440" cy="490" r="8"/>
+    <circle cx="600" cy="380" r="8"/><circle cx="760" cy="330" r="8"/><circle cx="920" cy="250" r="8"/>
+    <circle cx="1120" cy="180" r="8"/>
+  </g>
+  <text x="600" y="660" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="30" fill="#55636F">Replace this placeholder with your plot</text>
+</svg>
